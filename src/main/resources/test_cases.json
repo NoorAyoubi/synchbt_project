@@ -1,0 +1,36 @@
+{
+  "test_cases": [
+    {
+      "name": "small_easy",
+      "n": 4,
+      "d": 3,
+      "p1": 0.3,
+      "p2": 0.1,
+      "description": "Small problem, should find solution quickly"
+    },
+    {
+      "name": "medium_density",
+      "n": 8,
+      "d": 5,
+      "p1": 0.5,
+      "p2": 0.3,
+      "description": "Medium problem with moderate constraints"
+    },
+    {
+      "name": "hard_problem",
+      "n": 10,
+      "d": 3,
+      "p1": 0.8,
+      "p2": 0.5,
+      "description": "Hard problem, might have no solution"
+    },
+    {
+      "name": "guaranteed_solution",
+      "n": 6,
+      "d": 4,
+      "p1": 0.4,
+      "p2": 0.0,
+      "description": "All constraints allow all values - guaranteed solution"
+    }
+  ]
+}
